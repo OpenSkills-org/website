@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeCities | OpenSkills</title>
+  <meta name="description" content="We propose using interactive three-dimensional cities to explore the structure of software systems and see how they change over time.">
+  <link rel="canonical" href="https://www.openskills.org/projects/codecities/">
+  <link rel="icon" type="image/svg+xml" href="../../images/LogoO.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="../../"><img src="../../images/Logo.svg" width="434" height="138" alt="OpenSkills"></a>
+    <p>Established 2001</p>
+    <nav aria-label="Main">
+      <a href="../../">Home</a>
+      <a href="../">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>CodeCities</h1>
+    <p class="intro">What would a software system look like if you could walk through it? How would you recognise the parts that had changed since your last visit?</p>
+    <p>We propose developing CodeCities, an open source project that would allow people to explore a software system as a three-dimensional city in a web browser. We envisage using WebGL to draw the city.</p>
+    <p>The inspiration for this project comes from Richard Wettel’s <a href="https://wettel.github.io/codecity.html">CodeCity</a>.</p>
+
+    <h2>Representing software as a city</h2>
+    <p>A package might occupy a city block, with a building for each class in the package. The number of methods in a class might determine the height of its building and the number of instance variables its width.</p>
+    <p>Which of the larger classes have changed most often? You might choose to colour the buildings according to how often each class has changed in the past year. You could then distinguish at a glance between two equally tall buildings, one representing a class that has barely changed and the other a class that has changed almost every week.</p>
+    <p>We would like people to be able to define, save, reuse and share these mappings. A colleague could apply your mapping to another system, or suggest a different way of looking at the same one.</p>
+
+    <h2>Exploring a city</h2>
+    <p>As you move about the city, you might select a block to see which package it represents, then select a building to inspect the class and see how many methods it has. Where the information is available, you could follow a link to the source code.</p>
+
+    <h2>Watching a city change</h2>
+    <p>We would like to be able to trace the growth of a system, see how people have reorganised it and discover which parts have shrunk or disappeared.</p>
+    <p>Successive revisions in a Git repository are one possible source of historical information. You might step forwards and backwards through the revisions, compare two versions or watch the history unfold.</p>
+    <p>Suppose someone adds a package. If we redraw the whole city to accommodate the new block, you may have difficulty finding a familiar building even though the class it represents has hardly changed. How much of the layout can we preserve as the city evolves?</p>
+
+    <h2>Sources of information</h2>
+    <p>In keeping with our <a href="../../#design-philosophy">interface-centric approach to design</a>, we want to separate the work of gathering and analysing information about a software system from that of rendering the city.</p>
+    <p><a href="https://moosetechnology.org/">Moose</a> is of particular interest because it can analyse software written in several languages. We envisage an openly documented interface through which Moose or other tools could supply information to CodeCities, without tying it to any particular tool or programming language.</p>
+    <p>We could also connect CodeCities to a live development environment. For example, the common object model we propose for the <a href="../smalltalk-webui/">Smalltalk WebUI</a> could give CodeCities access to information about a running Smalltalk system.</p>
+
+    <h2>Current status</h2>
+    <p>We have experimented with rendering three-dimensional scenes in a web browser. We have yet to design the architecture, define the interfaces and implement CodeCities.</p>
+  </main>
+
+  <footer>
+    <p>OpenSkills is a registered trade mark in the United Kingdom.</p>
+  </footer>
+</body>
+</html>
