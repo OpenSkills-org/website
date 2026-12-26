@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Catalogue | OpenSkills</title>
+  <meta name="description" content="How the OpenSkills Catalogue aims to identify copies of digital material across storage systems and let independent tools analyse what they find.">
+  <link rel="canonical" href="https://www.openskills.org/projects/catalogue/">
+  <link rel="icon" type="image/svg+xml" href="../../images/LogoO.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="../../"><img src="../../images/Logo.svg" width="434" height="138" alt="OpenSkills"></a>
+    <p>Established 2001</p>
+    <nav aria-label="Main">
+      <a href="../../">Home</a>
+      <a href="../">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>The Catalogue</h1>
+    <p class="intro">Is the photograph on your laptop also in the archive? Would you recognise it if someone had given it a different name?</p>
+    <p>We are developing the Catalogue to help answer questions like these about digital material scattered across computers, shared drives and other storage systems.</p>
+
+    <h2>What have we seen, and where?</h2>
+    <p>Each time a piece of software called a crawler comes across a file, it records a sighting. The sighting tells us where and when the crawler saw the file and what it was called.</p>
+    <p>The Catalogue identifies the contents of the file separately. If the photograph on your laptop and the one in the archive are identical byte for byte, the Catalogue can associate both sightings with the same content. If you crop the photograph and save it under its original name, the next crawl can record the change while preserving the earlier sighting.</p>
+
+    <h2>Discovery and analysis</h2>
+    <p>A crawler needs to know how to find files on a particular storage system. It need know nothing about photography. A separate tool could read the camera settings recorded in the photograph and associate them with the content. The result would then be available for both copies.</p>
+    <p>This separation illustrates our <a href="../../#design-philosophy">interface-centric approach to design</a>. By documenting how tools record sightings and associate findings with content, we aim to let people develop crawlers and analysis tools independently. Someone adding a tool to recognise text in scanned documents would have no need to change any of the crawlers.</p>
+  </main>
+
+  <footer>
+    <p>OpenSkills is a registered trade mark in the United Kingdom.</p>
+  </footer>
+</body>
+</html>
