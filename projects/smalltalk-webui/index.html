@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Smalltalk WebUI | OpenSkills</title>
+  <meta name="description" content="How a common object model could allow developers to work with running Smalltalk images of different dialects using the same web-based development tools.">
+  <link rel="canonical" href="https://www.openskills.org/projects/smalltalk-webui/">
+  <link rel="icon" type="image/svg+xml" href="../../images/LogoO.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="../../"><img src="../../images/Logo.svg" width="434" height="138" alt="OpenSkills"></a>
+    <p>Established 2001</p>
+    <nav aria-label="Main">
+      <a href="../../">Home</a>
+      <a href="../">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>The Smalltalk WebUI</h1>
+    <p class="intro">Why should a Smalltalk developer have to change development environments when moving from one dialect of Smalltalk to another?</p>
+    <p>We propose a web-based development environment that would allow developers to work with several running Smalltalk images, potentially of different dialects, using a common set of tools.</p>
+
+    <h2>Everything is an object</h2>
+    <p>In a Smalltalk system everything is, or appears to be, an object. This applies equally to the objects that make up an application and those that represent the application itself. Classes, methods and even the individual stack frames of an executing program are represented by objects.</p>
+    <p>This consistency offers an opportunity to develop tools that work across several Smalltalk dialects.</p>
+
+    <h2>A common object model</h2>
+    <p>Although Smalltalk dialects share many concepts, the ways in which they represent those concepts vary.</p>
+    <p>We propose defining a common object model encompassing concepts such as packages, classes, methods, stack frames and breakpoints.</p>
+    <p>An Agent running within each Smalltalk image would project the dialect’s own representations onto the common object model. The WebUI would, in turn, present that model to the developer through familiar tools such as code browsers, object inspectors and debuggers.</p>
+    <p>The common object model would be versioned and would evolve over time. Its definition would form a substantial part of the specification of the openly documented API between the Agent and the WebUI.</p>
+
+    <h2>Working with several images</h2>
+    <p>A single WebUI could connect to several Smalltalk images simultaneously.</p>
+    <p>A developer might, for example, browse two implementations of the same class in different dialects, compare individual methods and transfer code from one image to another, making any necessary adaptations along the way.</p>
+
+    <h2>Beyond the WebUI</h2>
+    <p>This project illustrates our <a href="../../#design-philosophy">interface-centric approach to design</a>.</p>
+    <p>Someone developing a new Smalltalk dialect could gain access to existing development tools by implementing an Agent. Equally, someone with a different idea of how a development environment should work could implement an alternative user interface and use the existing Agents.</p>
+    <p>There is no requirement for a consumer of the common object model to provide a user interface at all. Code analysis tools, automated refactoring tools and AI coding agents could all use the same interface.</p>
+    <p>Our proposed CodeCities project, for example, could use the common object model to obtain information about the structure of a running Smalltalk system.</p>
+
+    <h2>Current status</h2>
+    <p>We have undertaken some early experiments with browser-based Smalltalk development tools.</p>
+    <p>We envisage beginning with read-only access to running Smalltalk images, progressively introducing facilities such as method editing and code evaluation. As the project develops, we expect to learn more about how best to accommodate the distinctive capabilities of individual dialects.</p>
+  </main>
+
+  <footer>
+    <p>OpenSkills is a registered trade mark in the United Kingdom.</p>
+  </footer>
+</body>
+</html>

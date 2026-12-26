@@ -20,6 +20,7 @@ Press Ctrl+C in the terminal to stop the server.
 - `projects/index.html` lists the projects.
 - `projects/skillsbase/index.html` provides a pattern for individual project pages.
 - `projects/catalogue/index.html` describes the Catalogue and links to its GitHub repository.
+- `projects/smalltalk-webui/index.html` describes how a common object model could support development tools across Smalltalk dialects.
 - `css/style.css` controls layout, typography and printing.
 - `images/Logo.svg` and `images/LogoO.svg` contain the original wordmark and favicon artwork.
 - `CNAME` sets the GitHub Pages custom domain to `www.openskills.org`.
