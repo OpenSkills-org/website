@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The SkillsBase | OpenSkills</title>
+  <meta name="description" content="How the original OpenSkills project linked people, skills and experience, and how independent tools might work together in a future SkillsBase.">
+  <link rel="canonical" href="https://www.openskills.org/projects/skillsbase/">
+  <link rel="icon" type="image/svg+xml" href="../../images/LogoO.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="../../"><img src="../../images/Logo.svg" width="434" height="138" alt="OpenSkills"></a>
+    <p>Established 2001</p>
+    <nav aria-label="Main">
+      <a href="../../">Home</a>
+      <a href="../">Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>The SkillsBase</h1>
+    <p class="intro">People who know how to do the same thing often describe their experience in quite different terms.</p>
+    <p>That makes it easy to overlook someone whose experience is a good match for the work at hand. We built the SkillsBase to help people find others with the skills they needed and to make their own skills and experience easier to discover.</p>
+
+    <h2>Connecting people and skills</h2>
+    <p>The SkillsBase linked a taxonomy of skills to members’ accounts of their experience. The taxonomy described each skill and its relationships to other skills. Each member could be linked to several skills, and each skill to many members.</p>
+    <p>Those relationships offered a way to look beyond the words in a CV. For example, someone looking for experience in object-oriented programming might follow a link to Smalltalk and find a member whose CV mentioned only the language.</p>
+
+    <h2>Developing the taxonomy</h2>
+    <p>Members built the taxonomy together through the SkillsBase web interface. They could add a skill, discuss it with other members and edit its description. The taxonomy grew from an initial focus on software development to cover a much wider range of skills.</p>
+    <p>Once a skill was considered stable, members could no longer edit it freely. Administrators could still correct mistakes.</p>
+
+    <h2>Identity and trust</h2>
+    <p>OpenSkills membership relied on a PGP web of trust. To join, a prospective member needed existing members to sign their PGP public key.</p>
+    <p>Vouching for someone’s identity is quite different from vouching for their ability to do a particular job. We discussed whether members might commend one another for their work, but had reservations about how such a system might be misused.</p>
+
+    <h2>The original implementation</h2>
+    <p>We developed and ran the SkillsBase as part of the original OpenSkills initiative. We wrote it in VisualWorks Smalltalk and used the GemStone object database as its primary store.</p>
+
+    <h2 id="cv-portability">HR-XML and the portability of information</h2>
+    <p>We wanted members to retain control of their own CVs. They could import and export them using HR-XML, a set of open standards for exchanging human resources information. We encouraged members to export their CVs and keep backup copies.</p>
+    <p>HR-XML was still young when OpenSkills began. The <a href="https://www.hropenstandards.org/news/hrropen-standards-a-history">HR-XML Consortium</a> published its first XML standards in 2001. Using an independently defined, machine-readable format meant that members could take a CV to another system that supported the same format, without having to enter their details all over again.</p>
+    <p>That freedom to move between services was central to our <a href="../../#design-philosophy">design philosophy</a>. Anyone could build a competing service that read the same CVs without needing to know how the SkillsBase stored them in GemStone.</p>
+
+    <h2>The evolution of open standards</h2>
+    <p>In 2014 the HR-XML Consortium became the HR Open Standards Consortium. Its work now extends beyond XML to include <a href="https://www.hropenstandards.org/standards">JSON formats and application programming interfaces</a>.</p>
+    <p>In 2026 the consortium released the <a href="https://www.hropenstandards.org/news/hr-open-standards-announces-official-release-of-the-trusted-career-profile-tcp">Trusted Career Profile</a>. It lets people combine their own accounts of their skills and experience with verifiable credentials issued by others. For example, someone could describe how they used a skill at work and include a qualification awarded by a college.</p>
+
+    <h2>Revisiting the SkillsBase</h2>
+    <p>We would like to revisit the SkillsBase. One question worth exploring is whether it would need to hold members’ CVs at all.</p>
+    <p>People could maintain their own profiles independently and choose what to share with the SkillsBase. A standard such as the Trusted Career Profile could give the SkillsBase a way to read that information and relate it to a shared taxonomy.</p>
+    <p>The taxonomy itself could evolve as a graph of skills and their relationships. Through openly documented interfaces, people could use independently developed tools to contribute to the graph, search for people with related skills and present what they find in different ways.</p>
+  </main>
+
+  <footer>
+    <p>OpenSkills is a registered trade mark in the United Kingdom.</p>
+  </footer>
+</body>
+</html>

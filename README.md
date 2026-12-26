@@ -1,6 +1,6 @@
 # OpenSkills website
 
-This repository contains the single-page website for [OpenSkills](https://www.openskills.org/).
+This repository contains the static website for [OpenSkills](https://www.openskills.org/).
 It uses plain HTML, CSS and local SVG images. No build step or package installation is required.
 
 ## Preview locally
@@ -16,7 +16,9 @@ Press Ctrl+C in the terminal to stop the server.
 
 ## Files
 
-- `index.html` contains the page content.
+- `index.html` contains the home page.
+- `projects/index.html` lists the projects.
+- `projects/skillsbase/index.html` provides a pattern for individual project pages.
 - `css/style.css` controls layout, typography and printing.
 - `images/Logo.svg` and `images/LogoO.svg` contain the original wordmark and favicon artwork.
 - `CNAME` sets the GitHub Pages custom domain to `www.openskills.org`.
